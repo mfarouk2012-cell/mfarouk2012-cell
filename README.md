@@ -1,0 +1,34 @@
+![Mohamed Farouk · Author and Engineer](author-banner.svg)
+
+I’m a senior electrical engineer and MEP manager based in Egypt. I hold PMP and PMI-RMP certifications. I’m also a data analyst, mathematician and author with an interest in AI and machine learning.
+
+When I write about programming, I like to show how changing one line can change the result.
+
+## Two names, one list
+
+What will `print(books)` show?
+
+```python
+books = ["Python"]
+shelf = books
+shelf.append("SQL")
+print(books)
+```
+
+<details>
+<summary><strong>Reveal the answer and try a change</strong></summary>
+
+The output is `['Python', 'SQL']`. Both names refer to the same list, so a change through `shelf` also shows up in `books`.
+
+Change the second line to `shelf = books.copy()` and run the program again. This time, `books` stays `['Python']`.
+
+</details>
+
+## Data and visualization
+
+Which chart makes the largest value easiest to spot? In [One dataset, four charts](https://github.com/mfarouk2012-cell/Data-Visualization/blob/main/simple-data-visualization.ipynb), I plot the same six values four ways with Matplotlib.
+
+- **Programming and data** · Python, SQL, NumPy and pandas
+- **Notebooks and dashboards** · Jupyter, Power BI and Tableau
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/mohammed-farouk-153baa44/)
