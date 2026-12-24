@@ -24,6 +24,18 @@ Change the second line to `shelf = books.copy()` and run the program again. This
 
 </details>
 
+## Python Quick Reference Series
+
+I wrote these five handbooks around questions you can answer by running a short program. [Browse the collection](https://mfarouk2012-cell.github.io/#books) or find an example by its printed page number.
+
+| Vol. | GitHub repository | Browse and download |
+| --- | --- | --- |
+| 01 | [Python Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-quick-reference-handbook) | [155 examples](https://mfarouk2012-cell.github.io/#library) |
+| 02 | [Advanced Python Quick Reference Handbook](https://github.com/mfarouk2012-cell/advanced-python-quick-reference-handbook) | [72 examples](https://mfarouk2012-cell.github.io/#library-2) |
+| 03 | [Python for Data Analysis Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-for-data-analysis-quick-reference-handbook) | [48 examples](https://mfarouk2012-cell.github.io/#library-3) |
+| 04 | [Python for Machine Learning Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-for-machine-learning-quick-reference-handbook) | [48 examples](https://mfarouk2012-cell.github.io/#library-4) |
+| 05 | [Python Automation Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-automation-quick-reference-handbook) | [48 examples](https://mfarouk2012-cell.github.io/#library-5) |
+
 ## Data and visualization
 
 Which chart makes the largest value easiest to spot? In [One dataset, four charts](https://github.com/mfarouk2012-cell/Data-Visualization/blob/main/simple-data-visualization.ipynb), I plot the same six values four ways with Matplotlib.
