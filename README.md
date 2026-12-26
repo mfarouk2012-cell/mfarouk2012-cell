@@ -26,7 +26,7 @@ Change the second line to `shelf = books.copy()` and run the program again. This
 
 ## Python Quick Reference Series
 
-I wrote these five handbooks around questions you can answer by running a short program. [Browse the collection](https://mfarouk2012-cell.github.io/#books) or find an example by its printed page number.
+I wrote these eight handbooks around questions you can answer by running a short program. [Browse the collection](https://mfarouk2012-cell.github.io/#books) or download the code for a specific volume.
 
 | Vol. | GitHub repository | Browse and download |
 | --- | --- | --- |
@@ -35,6 +35,9 @@ I wrote these five handbooks around questions you can answer by running a short 
 | 03 | [Python for Data Analysis Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-for-data-analysis-quick-reference-handbook) | [48 examples](https://mfarouk2012-cell.github.io/#library-3) |
 | 04 | [Python for Machine Learning Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-for-machine-learning-quick-reference-handbook) | [48 examples](https://mfarouk2012-cell.github.io/#library-4) |
 | 05 | [Python Automation Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-automation-quick-reference-handbook) | [48 examples](https://mfarouk2012-cell.github.io/#library-5) |
+| 06 | [Python for Web Development Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-for-web-development-quick-reference-handbook) | [48 examples · ZIP](https://github.com/mfarouk2012-cell/python-for-web-development-quick-reference-handbook/archive/refs/heads/main.zip) |
+| 07 | [Python for Data Engineering Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-for-data-engineering-quick-reference-handbook) | [48 examples · ZIP](https://github.com/mfarouk2012-cell/python-for-data-engineering-quick-reference-handbook/archive/refs/heads/main.zip) |
+| 08 | [Python for Artificial Intelligence Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-for-artificial-intelligence-quick-reference-handbook) | [48 examples · ZIP](https://github.com/mfarouk2012-cell/python-for-artificial-intelligence-quick-reference-handbook/archive/refs/heads/main.zip) |
 
 ## Data and visualization
 
