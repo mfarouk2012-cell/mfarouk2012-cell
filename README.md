@@ -39,6 +39,16 @@ I wrote these eight handbooks around questions you can answer by running a short
 | 07 | [Python for Data Engineering Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-for-data-engineering-quick-reference-handbook) | [48 examples](https://mfarouk2012-cell.github.io/#library-7) |
 | 08 | [Python for Artificial Intelligence Quick Reference Handbook](https://github.com/mfarouk2012-cell/python-for-artificial-intelligence-quick-reference-handbook) | [48 examples](https://mfarouk2012-cell.github.io/#library-8) |
 
+## Computer Science Fundamentals
+
+**Code Simplified Quick Reference Library**
+
+How would you find the busiest three minutes in a day? Try the sliding window on page 29, or search the examples by chapter, topic or page.
+
+| Book | GitHub repository | Browse examples |
+| --- | --- | --- |
+| 02 | [Data Structures Quick Reference Handbook](https://github.com/mfarouk2012-cell/data-structures-quick-reference-handbook) | [41 examples](https://mfarouk2012-cell.github.io/#library-csf02) |
+
 ## Data and visualization
 
 Which chart makes the largest value easiest to spot? In [One dataset, four charts](https://github.com/mfarouk2012-cell/Data-Visualization/blob/main/simple-data-visualization.ipynb), I plot the same six values four ways with Matplotlib.
