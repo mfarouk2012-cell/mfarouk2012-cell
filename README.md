@@ -47,7 +47,7 @@ How would you find the busiest three minutes in a day? Try the sliding window on
 
 | Book | GitHub repository | Browse examples |
 | --- | --- | --- |
-| 02 | [Data Structures Quick Reference Handbook](https://github.com/mfarouk2012-cell/data-structures-quick-reference-handbook) | [41 examples](https://mfarouk2012-cell.github.io/#library-csf02) |
+| 01 | [Data Structures Quick Reference Handbook](https://github.com/mfarouk2012-cell/data-structures-quick-reference-handbook) | [41 examples](https://mfarouk2012-cell.github.io/#library-csf01) |
 
 ## Data and visualization
 
