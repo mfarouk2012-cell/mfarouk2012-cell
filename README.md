@@ -54,6 +54,7 @@ How would you find the busiest three minutes in a day? Try the sliding window on
 | 05 | [Operating Systems Quick Reference Handbook](https://github.com/mfarouk2012-cell/operating-systems-quick-reference-handbook) | [34 examples](https://github.com/mfarouk2012-cell/operating-systems-quick-reference-handbook#operating-systems-quick-reference-handbook) |
 | 06 | [System Design Quick Reference Handbook](https://github.com/mfarouk2012-cell/system-design-quick-reference-handbook) | [34 examples](https://github.com/mfarouk2012-cell/system-design-quick-reference-handbook#system-design-quick-reference-handbook) |
 | 07 | [Computer Architecture & Digital Logic Quick Reference Handbook](https://github.com/mfarouk2012-cell/computer-architecture-quick-reference-handbook) | [34 examples](https://github.com/mfarouk2012-cell/computer-architecture-quick-reference-handbook#computer-architecture--digital-logic-quick-reference-handbook) |
+| 08 | [Database Internals Quick Reference Handbook](https://github.com/mfarouk2012-cell/database-internals-quick-reference-handbook) | [34 examples](https://github.com/mfarouk2012-cell/database-internals-quick-reference-handbook#paperback-directory) |
 
 ## Data and visualization
 
