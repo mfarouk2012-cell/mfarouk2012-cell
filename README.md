@@ -51,6 +51,7 @@ How would you find the busiest three minutes in a day? Try the sliding window on
 | 02 | [Algorithms Quick Reference Handbook](https://github.com/mfarouk2012-cell/algorithms-quick-reference-handbook) | [42 examples](https://mfarouk2012-cell.github.io/#library-algorithms) |
 | 03 | [Object-Oriented Programming Quick Reference Handbook](https://github.com/mfarouk2012-cell/object-oriented-programming-quick-reference-handbook) | [36 examples](https://mfarouk2012-cell.github.io/#library-oop) |
 | 04 | [Design Patterns Quick Reference Handbook](https://github.com/mfarouk2012-cell/design-patterns-quick-reference-handbook) | [38 examples](https://github.com/mfarouk2012-cell/design-patterns-quick-reference-handbook#design-patterns-quick-reference-handbook) |
+| 05 | [Operating Systems Quick Reference Handbook](https://github.com/mfarouk2012-cell/operating-systems-quick-reference-handbook) | [34 examples](https://github.com/mfarouk2012-cell/operating-systems-quick-reference-handbook#operating-systems-quick-reference-handbook) |
 
 ## Data and visualization
 
